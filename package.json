@@ -1,0 +1,14 @@
+{
+  "name": "selenium-scraper",
+  "version": "1.0.0",
+  "description": "Web scraper using Selenium",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.28.1",
+    "chromedriver": "^147.0.0"
+  }
+}
